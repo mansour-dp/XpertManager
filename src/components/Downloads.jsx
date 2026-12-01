@@ -6,7 +6,7 @@ import { fadeInUp } from "../constants/animationVariants";
 
 // Version et liens de téléchargement (Release GitHub publique).
 // Pour une nouvelle version : publier une nouvelle Release puis changer VERSION ici.
-const VERSION = "1.0.0";
+const VERSION = "1.1.1";
 const BASE = `https://github.com/malickt30/xpertmanager-downloads/releases/download/v${VERSION}`;
 
 const INSTALLERS = [
@@ -18,7 +18,7 @@ const INSTALLERS = [
 		title: "macOS — Apple Silicon",
 		subtitle: "Mac M1, M2, M3, M4 (depuis fin 2020)",
 		file: `xPertManager-${VERSION}-arm64.dmg`,
-		size: "438 Mo",
+		size: "441 Mo",
 	},
 	{
 		id: "mac-intel",
@@ -28,7 +28,7 @@ const INSTALLERS = [
 		title: "macOS — Intel",
 		subtitle: "Mac à processeur Intel (avant 2021)",
 		file: `xPertManager-${VERSION}-x86_64.dmg`,
-		size: "457 Mo",
+		size: "458 Mo",
 	},
 	{
 		id: "windows",
@@ -37,7 +37,7 @@ const INSTALLERS = [
 		title: "Windows",
 		subtitle: "Windows 10 et 11 (64 bits)",
 		file: `xPertManager-setup-${VERSION}.exe`,
-		size: "233 Mo",
+		size: "358 Mo",
 	},
 ];
 
@@ -115,7 +115,34 @@ const Downloads = () => {
 					})}
 				</div>
 
-				<p className="text-sm text-txt/80 text-center mt-8">
+				<div className="mt-8 bg-white rounded-2xl p-5 shadow-sm border border-gray-100 text-sm text-txt">
+					<p className="font-semibold text-dark mb-2">Après l'installation, ouvrez xPertManager :</p>
+					<ul className="list-disc pl-5 space-y-1">
+						<li>
+							<span className="font-semibold">« Essayer gratuitement (30 jours) »</span> : votre espace d'essai est créé en
+							quelques minutes, sans engagement, et un petit robot vous guide pas à pas.
+						</li>
+						<li>
+							<span className="font-semibold">« Rejoindre mon entreprise »</span> : votre entreprise utilise déjà
+							xPertManager ? Saisissez le code d'invitation donné par votre responsable, l'application se règle toute seule.
+						</li>
+					</ul>
+					<p className="mt-3">
+						📖 Pas à pas, avec les captures d'écran :{" "}
+						<a href="/guide#essai-gratuit" className="text-primary font-semibold underline">
+							Guide — démarrer votre essai gratuit
+						</a>
+						. Ensuite, le guide d'utilisation vous explique comment créer votre structure, vos services,
+						vos employés, vos projets, vos bulletins de paie et vos factures.
+					</p>
+				</div>
+
+				<p className="text-sm text-txt/80 text-center mt-6">
+					Windows : si le message « Windows a protégé votre ordinateur » s'affiche, cliquez « Informations
+					complémentaires » puis « Exécuter quand même ».
+				</p>
+
+				<p className="text-sm text-txt/80 text-center mt-3">
 					Sur Mac, vous ne savez pas quel modèle choisir ? menu Pomme → « À propos de ce Mac » :
 					« Puce Apple M… » = Apple Silicon, « Processeur … Intel » = Intel.
 				</p>

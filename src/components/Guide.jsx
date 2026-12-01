@@ -25,7 +25,7 @@ const Guide = () => {
 					Retour au site
 				</a>
 				<a
-					href={GUIDE_URL}
+					href={GUIDE_URL + (typeof window !== "undefined" ? window.location.hash : "")}
 					target="_blank"
 					rel="noopener noreferrer"
 					className="text-sm text-gray-600 hover:text-primary hover:underline"
@@ -34,7 +34,7 @@ const Guide = () => {
 				</a>
 			</div>
 			<iframe
-				src={GUIDE_URL}
+				src={GUIDE_URL + (typeof window !== "undefined" ? window.location.hash : "")}
 				title="Guide d'utilisation xPertManager"
 				className="flex-1 w-full border-0"
 			/>

@@ -6,7 +6,7 @@ const GUIDE_URL = "/aide/xPertManagerHelpfr.html";
 const Guide = () => {
 	useEffect(() => {
 		const previousTitle = document.title;
-		document.title = "Guide d'utilisation - xPertManager";
+		document.title = "Guide d'utilisation de xPertManager";
 		return () => {
 			document.title = previousTitle;
 		};
